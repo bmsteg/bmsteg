@@ -2,7 +2,7 @@
 
 **Senior Full Stack Engineer** · Buenos Aires, Argentina · Disponible para trabajar (remoto, híbrido o presencial)
 
-Más de 13 años construyendo software de punta a punta. Pasé por **Capgemini** y **Quares IT Solutions**, desde 2016 trabajo como **freelance con clientes de Fiverr y directos**, y hoy diseño, programo y opero **[Alta Gama](https://altagama.com.ar)**, mi plataforma SaaS con agentes de IA.
+Más de 13 años construyendo software de punta a punta. Pasé por **Capgemini** y **Quares IT Solutions**, desde 2013 trabajo como **freelance con clientes de Fiverr y directos**, y hoy diseño, programo y opero **[Alta Gama](https://altagama.com.ar)**, mi plataforma SaaS con agentes de IA.
 
 🌐 [maxistegman.com.ar](https://maxistegman.com.ar) · 💼 [LinkedIn](https://www.linkedin.com/in/maxistegman/) · 📄 [CV (PDF)](https://maxistegman.com.ar/CV-Maxi-Stegman.pdf) · 📄 [CV in English](https://maxistegman.com.ar/CV-Maxi-Stegman-EN.pdf) · ✉️ stegmanmaxi@gmail.com
 
@@ -40,7 +40,7 @@ El código de la plataforma es privado. Publico partes seleccionadas como ejempl
 
 ### 💼 Experiencia
 
-- **Freelance (Fiverr y clientes directos) · Alta Gama** — Senior Software Developer & Independent IT Consultant (2016 – hoy)
+- **Freelance (Fiverr y clientes directos) · Alta Gama** — Senior Software Developer & Independent IT Consultant (2013 – hoy)
 - **Quares IT Solutions** — Senior Web Developer · PHP y .NET (2016 – 2018)
 - **Capgemini** — .NET Software Developer (2013 – 2016)
 - **Tu Sitio Ya** — Desarrollador PHP y Web (2012 – 2013)
